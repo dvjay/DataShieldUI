@@ -19,7 +19,6 @@ def create_app() -> Flask:
     # Configuration
     app.config['SQLALCHEMY_DATABASE_URI'] = settings.DATABASE_URL
     app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = settings.SQLALCHEMY_TRACK_MODIFICATIONS
-    app.config['SQLALCHEMY_ENGINE_OPTIONS'] = settings.SQLALCHEMY_ENGINE_OPTIONS
     app.config['SECRET_KEY'] = settings.SECRET_KEY
     app.config['DEBUG'] = settings.DEBUG
     
